@@ -11,19 +11,19 @@ As previously mentioned, this game is traditionally played in person with an act
 
 ## Usage and Screenshots
 * The following information are subject to change and may be outdate
-![Main form](https://github.com/smyers24/smyers24.github.io/blob/master/_site/assets/blog_images/dndHub_MainProgram.png)
+![Main form](/assets/blog_images/dndHub_MainProgram.png)
 There are several boxes in the main portion of the program: Chacter, File Management, and Roll.
 #### Character
 This box contains the character 'Name', HP (health points), and AC (armor class). The values entered in these fields will save on program close, and reload once it's launched.
 
 #### File Management
-The file management box is used to open any files/URLs that might need to be opened for a given session. It accepts a .txt file with line-separated links. The program will automatically open all of the links in the computers default program. For example, one might want to launch wikipedia.org, google.com, and github.com. A sample text file might look like this ![File Opening](https://github.com/smyers24/smyers24.github.io/blob/master/_site/assets/blog_images/dndHub_OpenThings.png)<br>
+The file management box is used to open any files/URLs that might need to be opened for a given session. It accepts a .txt file with line-separated links. The program will automatically open all of the links in the computers default program. For example, one might want to launch wikipedia.org, google.com, and github.com. A sample text file might look like this ![File Opening](/assets/blog_images/dndHub_OpenThings.png)<br>
 Click 'Open List of Things', navigate to the file, and hit okay. The links will open. Additionally, it will populate a listbox which contains the opened links. Simply double click a link in the box to re-open it.
 
 The 'Open Map' button is an easy way to have the map open at all times. After clicking this button, navigate to the saved map file. Click OK, and it will open in the 'Map' tab at the top of the program. Eventually this will also support URLs, and the tab control may change to a side bar.
 #### Roll
 This is the most complicated of the boxes. It features a 'Dice Box' which has boxes for all of the accepted DnD dice. The GUI is still in early development and will be changing once all core features are developled. 
-![Dice Box](https://github.com/smyers24/smyers24.github.io/blob/master/_site/assets/blog_images/dndHub_DiceBox.png) <br>
+![Dice Box](/assets/blog_images/dndHub_DiceBox.png) <br>
 ###### Rolling Dice
 The user can enter the number of dice rolls to the left of the corresponding dice button. Additionally, they can enter a modifier to the right of it. For example, if I wanted to roll 4, 8 sided dice and add 2 to the final sum I would enter 4 in the textbox immediately to the left of the 'd8' button. Then I would enter 2 in the box to the right of it. Finally, click the d4 button. A label to the right will update with the total. This roll would be called 4d8 + 2. 
 ** At present, the RegEx parsing doesn't support negative modifiers. So a -2 would still count as a +2. 

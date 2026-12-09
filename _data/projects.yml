@@ -1,0 +1,49 @@
+# Projects shown on the home page (featured: true) and on /projects/.
+# url: a page on this site. repo: the GitHub link. private: true hides the repo link.
+- name: Fooderal Reserve
+  featured: true
+  url: /projects/fooderal-reserve/
+  image: /assets/projects/fooderal-reserve/recipes.webp
+  image_width: 1280
+  image_height: 800
+  private: true
+  year: 2026
+  summary: >-
+    A self-hosted recipe manager for my household: spin a wheel for dinner, cook
+    from what's in the pantry, import recipes from a link, plan the week and get one
+    shopping list sorted by aisle.
+  stack: [React, TypeScript, Python, FastAPI, PostgreSQL, Docker]
+
+- name: Dungeons and Dragons Hub
+  url: /technical/2022/03/11/Dungeons-and-Dragons-Hub-V2.html
+  repo: https://github.com/smyers24/DnD_Hub
+  summary: >-
+    A Windows desktop app for running a D&D session: character data saved as JSON,
+    dice rolls parsed from text, and one-click opening of every file and link the
+    session needs.
+  stack: [C#, WinForms, Regex, JSON]
+
+- name: Word cloud from a web page
+  repo: https://github.com/smyers24/Word-Cloud-from-HTML-Parse
+  summary: Enter the URL of a web page and get a word cloud of its text.
+  stack: [Python]
+
+- name: Text to NATO phonetic alphabet
+  repo: https://github.com/smyers24/Text-to-NATO-Phonetic-Alphabet
+  summary: Converts text into the matching NATO phonetic alphabet words.
+  stack: [Python]
+
+- name: Change machine
+  repo: https://github.com/smyers24/Change-Machine
+  summary: Enter an amount and get back the coins it breaks into, largest first.
+  stack: [Python]
+
+- name: Finite difference method
+  repo: https://github.com/smyers24/Finite-Difference-Method
+  summary: The finite difference method applied to a computational study of muscle biomechanics.
+  stack: [MATLAB]
+
+- name: Spring-mass system analysis
+  repo: https://github.com/smyers24/Spring-Mass-System-Analysis-using-LU-Decomp-and-Cramers-Rule
+  summary: A spring-mass system at equilibrium solved with LU decomposition and Cramer's rule, as practice coding math algorithms.
+  stack: [C++, MATLAB]

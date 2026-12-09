@@ -1,2 +1,11 @@
-.sass-cache
+_site/
+.sass-cache/
+.jekyll-cache/
 .jekyll-metadata
+.bundle/
+vendor/
+# LaTeX build output from resume/
+*.aux
+*.log
+*.out
+*.synctex.gz

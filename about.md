@@ -1,65 +1,51 @@
 ---
-layout: page
 title: About
 permalink: /about/
+lede: Full stack engineer, electrical engineer by training, and someone who likes writing code that saves other people time.
 ---
 
-## Introduction 
-Hello!
+## Hello!
 
+My name is Scott Myers and I am a full stack engineer with 3+ years of full-time software development experience. Currently, I work on a scrum team at Exiger where my teammates and I collaboratively build a financial compliance OMS platform using industry standard tools like Jenkins, Git, ASP.NET, and more. I'm most comfortable with C# but am also familiar with JavaScript and Python. Previously, I built desktop applications used to automate testing and save engineers from doing tedious, repeated work. In doing so, I became passionate about writing code that makes other people's lives easier.
 
-My name is Scott Myers and I am a full stack engineer with 3+ years of full‑time software development experience. Currently, I work on a scrum team at Exiger
-where my teammates and I collaboratively build a financial compliance OMS platform using industry standard tools like Jenkins,
-Git, ASP.NET, and more. I’m most comfortable with C# but am also familiar with Javascript and Python. Previously, I built desktop
-applications used to automate testing and save engineers from doing tedious, repeated work. In doing so, I became passionate
-about writing code that makes other people’s lives easier.
+Outside of coding, my interests lie in video games, cooking, and hanging out with my dog.
 
-Outside of coding, my interests lie in video games, cooking, and hanging out with my dog. 
+Want to talk? I'm always interested in hearing new ideas, starting new collaborations, and getting feedback. Email me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> or find me on [GitHub](https://github.com/{{ site.github_username }}).
 
-Want to talk? Feel free to reach out to me! I'm always interested in hearing new ideas, starting new collaborations, and getting feedback.
-scott@scottmyers.dev
+## Programming skills
 
-Check out my Github account at [GitHub](https://github.com/smyers24) .
-
-My programming experience overview can be seen below:
-
-## Programming Skills
-
-#### C#: Backend, desktop applications, and more
-- Backend duties such as APIs, data processing, and more.
-- Desktop development. Typically helpful tools that automate tedious tasks or save time by aggregating commonly needed tools.
+### C#: back end, desktop applications and more
+- Back-end work such as APIs, data processing and more.
+- Desktop development, typically tools that automate tedious tasks or save time by bringing commonly needed tools together.
 - Writing tests and ensuring proper code coverage.
-- Writing tools to monitor system health
+- Writing tools to monitor system health.
 
-#### Javascript: Frontend work
-- Write code to fulfill scripting needs for frontend work. 
+### JavaScript and Razor (CSHTML): front end
+- Scripting for front-end work.
+- Views written in Razor to go with the JavaScript.
 
-#### CSHTML: Frontwork
-- Complement Javscript code with views using Razor
+### Python: projects
+- Several Raspberry Pi projects, such as a Spotify server, a Minecraft server and basic LED control.
+- Smaller projects such as [a change machine](https://github.com/smyers24/Change-Machine) and [a text to NATO phonetic alphabet translator](https://github.com/smyers24/Text-to-NATO-Phonetic-Alphabet).
+- A stats analysis program and a web crawler that generates word clouds.
 
-#### Python: Basic projects
-  - Several Raspberry Pi projects such as: Spotify server, Minecraft server, basic LED control, and more.
-  - 'Traditional' projects include [a basic change machine](https://github.com/smyers24/Change-Machine.git) or [a text to NATO phonetic alphabet translator](https://github.com/smyers24/Text-to-NATO-Phonetic-Alphabet.git)
-  - Working on stats analyzing program and web crawler that generates word clouds.
-  
-#### Verilog: FPGAs - both simulations and on hardware
-- Interfacing between ethernet and dma protocols to manage data in a complex FPGA system.
-- Improve and optimize low-latency systems  
-  
-#### LabVIEW: Many automation based projects
-- Complex automation program utilizing Digilent Waveforms SDK, SCPI commands, data processing, and file IO. 
-	- Purpose is to reduce labor hours spent on repetitive tasks. Runs test, processes data, and saves for later examination.
-	- Cut down test time by over 400%. Still in regular use.
-	- Entirely self-lead.
-  
-#### MATLAB/Octave : Data-processing algorithms
-- Find and isolate problematic patterns in a system. Take massive data sets and evaluate for abnormalities.
-	- Successfully located issue and lead to the resolution of a critical and longstanding bug. 
-- Complex algorithm solving
- 
-#### C++: Self-taught basics
-- Basic knowledge of syntax and fundamentals. Implemented several math algorithms.
-  
-#### BGScript: Blueooth 
-- Establish psuedo-serial communication over Blueooth protocols between microcontroller and computer. 
-- Basic knowledge of syntax and fundamentals. Primary applications have been microcontrollers.
+### Verilog: FPGAs, in simulation and on hardware
+- Interfacing between Ethernet and DMA protocols to manage data in a complex FPGA system.
+- Improving and optimizing low-latency systems.
+
+### LabVIEW: automation
+- A complex automation program using the Digilent WaveForms SDK, SCPI commands, data processing and file I/O.
+  - Built to cut the labor hours spent on repetitive tasks: it runs the test, processes the data and saves it for later review.
+  - Cut test time by over 400%, and is still in regular use.
+  - Entirely self-led.
+
+### MATLAB and Octave: data processing
+- Finding and isolating problem patterns in a system by evaluating massive data sets for abnormalities.
+  - Located the issue behind, and led to the fix of, a critical and long-standing bug.
+- Complex algorithm solving.
+
+### C++: self-taught basics
+- Syntax and fundamentals; implemented several math algorithms.
+
+### BGScript: Bluetooth
+- Pseudo-serial communication over Bluetooth between a microcontroller and a computer.

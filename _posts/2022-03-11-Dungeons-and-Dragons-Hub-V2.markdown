@@ -26,7 +26,7 @@ TODO: Add sample schema to the repo
 This box contains the character 'Name', Level, HP (Hit Points / Health), Armor Class, Initiative, and Walking Speed. These values are core to many functions of playing a character
 
 #### File Management
-The file management box is used to open any files/URLs that might need to be opened for a given session. It accepts a .txt file with line-separated links. The program will automatically open all of the links in the computers default program. For example, one might want to launch wikipedia.org, google.com, and github.com. A sample text file might look like this ![File Opening](https://github.com/smyers24/smyers24.github.io/blob/master/_site/assets/blog_images/dndHub_OpenThings.png?raw=true)<br>
+The file management box is used to open any files/URLs that might need to be opened for a given session. It accepts a .txt file with line-separated links. The program will automatically open all of the links in the computers default program. For example, one might want to launch wikipedia.org, google.com, and github.com. A sample text file might look like this ![File Opening](/assets/blog_images/dndHub_OpenThings.png)<br>
 Click 'Open List of Things', navigate to the file, and hit okay. The links will open. Additionally, it will populate a listbox which contains the opened links. Simply double click a link in the box to re-open it.
 
 (WIP)
@@ -45,7 +45,7 @@ These rows can be clicked to roll.
 
 #### Roll
 This is the most complicated of the boxes. It features a 'Dice Box' which has boxes for all of the accepted DnD dice. (OUTDATED - SEE OVERALL VIEW FOR UPDATED)
-![Dice Box](https://github.com/smyers24/smyers24.github.io/blob/master/_site/assets/blog_images/dndHub_DiceBox.png?raw=true) <br>
+![Dice Box](/assets/blog_images/dndHub_DiceBox.png) <br>
 
 ###### Rolling Dice
 The user can enter the number of dice rolls to the left of the corresponding dice button. Additionally, they can enter a modifier to the right of it. For example, if I wanted to roll 4, 8 sided dice and add 2 to the final sum I would enter 4 in the textbox immediately to the left of the 'd8' button. Then I would enter 2 in the box to the right of it. Finally, click the d4 button. A label to the right will update with the total. This roll would be called 4d8 + 2. 
