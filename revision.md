@@ -2,6 +2,7 @@
 layout: page
 title: Revision History
 permalink: /revisions/
+sitemap: false
 ---
 
 Revision History page. To be updated as changes are made and things are learned. Also including notes and long-term goals

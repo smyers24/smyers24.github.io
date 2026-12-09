@@ -1,0 +1,33 @@
+---
+layout: default
+title: Scott Myers
+---
+<section class="hero">
+  <p class="eyebrow">{{ site.tagline }}</p>
+  <h1>Hi, I'm Scott. I build software that makes other people's work easier.</h1>
+  <p>Eight years across the stack, from FPGA test automation to cloud migrations and AI developer tooling. Here you'll find what I'm building and what I've learned along the way.</p>
+  <div class="button-row">
+    <a class="button" href="{{ '/projects/' | relative_url }}">See my projects</a>
+    <a class="button secondary" href="{{ '/resume/' | relative_url }}">Resume</a>
+    <a class="button secondary" href="https://github.com/{{ site.github_username }}">GitHub</a>
+  </div>
+</section>
+
+<section aria-labelledby="featured-heading">
+  <div class="section-head">
+    <h2 id="featured-heading">Featured project</h2>
+    <a href="{{ '/projects/' | relative_url }}">All projects</a>
+  </div>
+  <div class="card-grid">
+    {%- assign featured = site.data.projects | where: "featured", true %}
+    {%- for project in featured %}{% include project-card.html project=project %}{% endfor %}
+  </div>
+</section>
+
+<section aria-labelledby="writing-heading">
+  <div class="section-head">
+    <h2 id="writing-heading">Latest writing</h2>
+    <a href="{{ '/blog/' | relative_url }}">All posts</a>
+  </div>
+  {% include post-list.html posts=site.posts limit=4 %}
+</section>

@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="page-header">
+    <p class="eyebrow"><a href="{{ '/blog/' | relative_url }}">Blog</a></p>
+    <h1 itemprop="headline">{{ page.title }}</h1>
+    <p class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%B %-d, %Y" }}</time>
+      &middot; {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read
+      {%- if page.tags.size > 0 %} &middot; {{ page.tags | join: ', ' }}{% endif %}
+    </p>
+  </header>
+  <div class="prose" itemprop="articleBody">
+    {{ content }}
+  </div>
+  <nav class="post-nav" aria-label="More posts">
+    {%- if page.previous %}<a href="{{ page.previous.url | relative_url }}" rel="prev"><span>Older</span>{{ page.previous.title }}</a>{% endif %}
+    {%- if page.next %}<a href="{{ page.next.url | relative_url }}" rel="next"><span>Newer</span>{{ page.next.title }}</a>{% endif %}
+  </nav>
+</article>

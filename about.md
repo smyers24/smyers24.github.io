@@ -1,65 +1,38 @@
 ---
-layout: page
 title: About
 permalink: /about/
+lede: Senior engineer and tech lead. I design, migrate and run distributed systems, cloud platforms and production AI tooling, and I like staying hands-on in the code.
 ---
 
-## Introduction 
-Hello!
+## Hello!
 
+I'm Scott Myers, a senior engineer and tech lead with 8+ years of experience. Most recently I was Tech Lead and Interim Engineering Manager at Exiger, where I led a multi-region GCP to AWS migration, turned around a struggling platform, and built AI developer tooling that's now used across six teams. I like taking ambiguous, cross-team problems from design through release, and I work mostly in C#/.NET, Kotlin/Java and Python.
 
-My name is Scott Myers and I am a full stack engineer with 3+ years of full‑time software development experience. Currently, I work on a scrum team at Exiger
-where my teammates and I collaboratively build a financial compliance OMS platform using industry standard tools like Jenkins,
-Git, ASP.NET, and more. I’m most comfortable with C# but am also familiar with Javascript and Python. Previously, I built desktop
-applications used to automate testing and save engineers from doing tedious, repeated work. In doing so, I became passionate
-about writing code that makes other people’s lives easier.
+I started out as an electrical engineer (B.S., Penn State), building test automation and signal-processing software for hardware. That's where I learned the thing I still care most about: writing software that makes other people's work easier.
 
-Outside of coding, my interests lie in video games, cooking, and hanging out with my dog. 
+Outside of work I like video games, cooking (hence [Fooderal Reserve]({{ '/projects/fooderal-reserve/' | relative_url }})), and hanging out with my dog.
 
-Want to talk? Feel free to reach out to me! I'm always interested in hearing new ideas, starting new collaborations, and getting feedback.
-scott@scottmyers.dev
+Want to talk? I'm always interested in new ideas, collaborations and feedback. Email me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> or find me on [GitHub](https://github.com/{{ site.github_username }}). My [resume]({{ '/resume/' | relative_url }}) has the details.
 
-Check out my Github account at [GitHub](https://github.com/smyers24) .
+## Highlights
 
-My programming experience overview can be seen below:
+- **Platform turnaround:** cut monthly incidents by 75% and brought the slowest endpoints of a core product from 30 seconds to under 2.
+- **AI developer tooling:** built a PR review bot on the Anthropic SDK that reviews about 100 pull requests a day across six teams, plus an incident triage agent that cut time to root cause from over an hour to about 15 minutes.
+- **Cloud migration:** led five engineers moving 10+ services from GCP to multi-region AWS (EC2, RDS, Kubernetes, Terraform) while staying FedRAMP compliant, with all cutover inside maintenance windows.
+- **Observability:** moved from Datadog to Grafana with no telemetry gaps, adding tracing and alerting and saving $400K a year.
+- **Leadership:** managed five engineers for nine months as interim EM and helped hire six engineers.
 
-## Programming Skills
+## Skills
 
-#### C#: Backend, desktop applications, and more
-- Backend duties such as APIs, data processing, and more.
-- Desktop development. Typically helpful tools that automate tedious tasks or save time by aggregating commonly needed tools.
-- Writing tests and ensuring proper code coverage.
-- Writing tools to monitor system health
+### Languages
+C#/.NET, Kotlin, Java, Python and SQL (PostgreSQL and SQL Server), with working knowledge of TypeScript, React and Node.js.
 
-#### Javascript: Frontend work
-- Write code to fulfill scripting needs for frontend work. 
+### Architecture and cloud
+Distributed systems, microservices, REST APIs, event-driven architecture (Kafka, RabbitMQ), AWS, GCP, Docker, Kubernetes, Terraform, and observability (Grafana, Elasticsearch, Datadog).
 
-#### CSHTML: Frontwork
-- Complement Javscript code with views using Razor
+### Leadership and practice
+Engineering standards, cloud migrations, hiring and interview design, coaching, code review, TDD, CI/CD, and AI developer tooling (Claude Code, Cursor, Anthropic SDK).
 
-#### Python: Basic projects
-  - Several Raspberry Pi projects such as: Spotify server, Minecraft server, basic LED control, and more.
-  - 'Traditional' projects include [a basic change machine](https://github.com/smyers24/Change-Machine.git) or [a text to NATO phonetic alphabet translator](https://github.com/smyers24/Text-to-NATO-Phonetic-Alphabet.git)
-  - Working on stats analyzing program and web crawler that generates word clouds.
-  
-#### Verilog: FPGAs - both simulations and on hardware
-- Interfacing between ethernet and dma protocols to manage data in a complex FPGA system.
-- Improve and optimize low-latency systems  
-  
-#### LabVIEW: Many automation based projects
-- Complex automation program utilizing Digilent Waveforms SDK, SCPI commands, data processing, and file IO. 
-	- Purpose is to reduce labor hours spent on repetitive tasks. Runs test, processes data, and saves for later examination.
-	- Cut down test time by over 400%. Still in regular use.
-	- Entirely self-lead.
-  
-#### MATLAB/Octave : Data-processing algorithms
-- Find and isolate problematic patterns in a system. Take massive data sets and evaluate for abnormalities.
-	- Successfully located issue and lead to the resolution of a critical and longstanding bug. 
-- Complex algorithm solving
- 
-#### C++: Self-taught basics
-- Basic knowledge of syntax and fundamentals. Implemented several math algorithms.
-  
-#### BGScript: Blueooth 
-- Establish psuedo-serial communication over Blueooth protocols between microcontroller and computer. 
-- Basic knowledge of syntax and fundamentals. Primary applications have been microcontrollers.
+### Earlier work
+- **Hardware and test automation:** LabVIEW automation with the Digilent WaveForms SDK and SCPI that cut test time by over 400%; Verilog on FPGAs, interfacing Ethernet and DMA in low-latency systems; MATLAB analysis of large data sets that found the cause of a long-standing critical bug.
+- **Side projects:** Raspberry Pi servers (Spotify, Minecraft), Bluetooth serial links in BGScript, and small Python and C++ programs on the [projects page]({{ '/projects/' | relative_url }}).

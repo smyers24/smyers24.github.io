@@ -1,52 +1,145 @@
 %!TEX TS-program = xelatex
 %!TEX encoding = UTF-8 Unicode
 % Awesome CV LaTeX Template
-%
-% This template has been downloaded from:
 % https://github.com/posquit0/Awesome-CV
 %
-% Author:
-% Claud D. Park <posquit0.bj@gmail.com>
-% http://www.posquit0.com
-%
-% Template license:
-% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
-%
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     Configuration
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%%% Themes: Awesome-CV
+% Public web copy of the general resume: no email, phone or location.
+% General-purpose resume for Senior / Staff Engineer and Tech Lead roles.
+% Use this when a recruiter reaches out without a specific job description.
+% Build: .\build.ps1   (or: xelatex -interaction=nonstopmode Scott_Myers_Resume.tex)
+
 \documentclass[]{awesome-cv}
+\geometry{left=1.4cm, top=0.65cm, right=1.4cm, bottom=0.45cm, footskip=.25cm}
 \usepackage{textcomp}
-\usepackage{lipsum}
 \usepackage[none]{hyphenat}
-\usepackage[1]{pagesel}
 \linespread{1}
-%%% Override a directory location for fonts(default: 'fonts/')
 \fontdir[fonts/]
 \usepackage[T1]{fontenc}
-%%% Configure a directory location for sections
-\newcommand*{\sectiondir}{resume/}
 
 %%% Override color
-%% Color for highlight
-\definecolor{awesome}{HTML}{000000}%Yellow
-%% Colors for text
-\definecolor{darktext}{HTML}{000000} %green
-\definecolor{text}{HTML}{000000} % pink
-\definecolor{graytext}{HTML}{000000} % red
-\definecolor{lighttext}{HTML}{000000} %blue
-%%% Override a separator for social informations in header(default: ' | ')
-%\headersocialsep[\quad\textbar\quad]
-    \begin{document}  
+\definecolor{awesome}{HTML}{000000}
+\definecolor{darktext}{HTML}{000000}
+\definecolor{text}{HTML}{000000}
+\definecolor{graytext}{HTML}{000000}
+\definecolor{lighttext}{HTML}{000000}
+
+\frenchspacing
+
+%%% Fix entry spacing on newer MiKTeX: the class's trailing -2mm makes the
+%%% next entry's heading overlap the last bullet.
+\renewenvironment{cvitems}{
+  \vspace{-4mm}
+  \begin{justify}
+  \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+    \setlength{\parskip}{0pt}
+    \renewcommand{\labelitemi}{\bullet}
+}{
+  \end{itemize}
+  \end{justify}
+  \vspace{2mm}
+}
+
+\begin{document}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Profile
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \begin{center}
-	\headerfirstnamestyle{Scott} \headerlastnamestyle{Myers} \\
-	\vspace{1mm}
-	{\faEnvelope\ scott@scottmyers.dev} | {\faLink\ https://github.com/smyers24} | {\faLink\ https://scottmyers.dev}
+	% \char32 emits a real space glyph so the PDF text layer reads "Scott Myers" (plain glue extracted as "ScottMyers")
+	\headerfirstnamestyle{Scott\char32}\headerlastnamestyle{Myers} \\
+	\vspace{1.2mm}
+	{\faGlobe\ scottmyers.dev} \enspace|\enspace {\faGithub\ github.com/smyers24}
 \end{center}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Summary
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\vspace{-1mm}
+\cvsection{Summary}
+\begin{justify}
+{\fontsize{9.2pt}{1.2em}\bodyfontlight\color{text}\selectfont
+Senior engineer and tech lead with 8+ years designing, migrating, and operating distributed systems, cloud platforms, and production AI tooling. Most recently Tech Lead and Interim Engineering Manager at Exiger: led a multi-region GCP to AWS migration, turned around a struggling platform, and built AI developer tooling adopted across 6 teams, while staying hands-on in the code. Takes ambiguous, cross-team problems from design through release. Works across C\#/.NET, Kotlin/Java, and Python; looking to stay hands-on as a Senior/Staff IC building with AI-native workflows.
+\par}
+\end{justify}
+
+\vspace{-1mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Experience
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\cvsection{Experience}
+\begin{cventries}
+\linespread{1.24}
+	\cventry
+	{Tech Lead}
+	{Exiger}
+	{}
+	{November 2024 – November 2026}
+	{\begin{cvitems}
+		\item {Turned around an unstable platform where firefighting crowded out features, cutting monthly incidents \textbf{75\%}: won a transfer of 3 engineers, reworked slow SQL and fragile endpoints in the core product (p50 on its slowest endpoints from \textbf{30s to under 2s}, ending p99 timeouts over 60s), and led a 2-month port of about 10 fragile RabbitMQ plugins from .NET 4.8 to .NET~10.}
+		\item {Built a PR review bot (Anthropic SDK) from scratch in under 2 days with Claude Code, now standard across 6 teams and reviewing \textbf{\textasciitilde100 PRs a day}: comment-only with a required human approver, with layered org → team → individual rules teams tuned to their conventions; cut first-pass review turnaround by about \textbf{35\%}. Set AGENTS.md, PR, and unit-test standards for a 5-person team.}
+		\item {Built an incident triage agent spanning multiple services and integrating Elasticsearch, Grafana, xMatters, Slack, and Claude Code; triggered by alerts or plain-English questions, it cut time to root cause from over an hour to about \textbf{15 minutes}.}
+		\item {Built an agentic RAG assistant (Python, Anthropic SDK) on a self-updating knowledge graph, giving a 5-person team's coding agents and the triage agent system-level context and cutting token usage by \textbf{20\%}.}
+		\item {Led a 5-engineer team through the GCP to AWS migration: moved 10+ services onto multi-region EC2, RDS, and Kubernetes with Terraform, migrated SendGrid to SES, and automated CI/CD on Bitbucket Pipelines; partnered with SecOps to keep the platform \textbf{FedRAMP}-compliant and kept all cutover downtime within scheduled maintenance windows.}
+		\item {Planned and led the phased Datadog-to-Grafana observability migration across multi-region staging and production with no telemetry gaps; added distributed tracing and automated alerting while cutting monitoring costs by \textbf{\$400K} a year.}
+		\item {Managed 5 engineers as Interim Engineering Manager for 9 months: ran 1:1s and career growth and shifted the team to engineer-owned projects, each engineer leading their own initiative from design to release. Across 6 years at Exiger, helped hire 6 engineers and overhaul technical interviews for AI-assisted development.}
+		\end{cvitems}}
+	\cventry
+	{Senior Software Engineer}
+	{}
+	{}
+	{May 2022 – November 2024}
+	{\begin{cvitems}
+		\item {Full-stack (backend-focused) on a core product, an ARR anchor serving several thousand clients: shipped features and documented APIs that helped onboard and retain clients, and handled its day-to-day support, bug fixes, incidents, and SQL tuning.}
+		\item {Split monolithic services into containerized microservices (Docker) and event-driven Kafka pipelines with \textbf{zero data loss}, feeding that product and several internal systems.}
+		\item {Built high-throughput microservices and REST APIs in Kotlin and Java for real-time risk analytics, holding sub-100ms response times.}
+		\end{cvitems}}
+	\cventry
+	{Software Engineer}
+	{}
+	{}
+	{August 2020 – May 2022}
+	{\begin{cvitems}
+		\item {Built a testing framework that cut test-suite runtime from tens of seconds to hundreds of milliseconds, driving team-wide adoption of test-driven development (TDD).}
+		\item {Full-stack on enterprise risk analytics: built core C\# and SQL Server backend services and many internal and client-facing UIs.}
+		\end{cvitems}}
+	\cventry
+	{Software Engineer}
+	{QorTek Inc.}
+	{}
+	{June 2018 – August 2020}
+	{\begin{cvitems}
+		\item {Led development of a closed-loop acoustic signal processing system in C\#/.NET, including a low-latency streaming protocol for hardware-coupled data acquisition and core signal-processing libraries.}
+		\end{cvitems}}
+\end{cventries}
+
+\vspace{-1mm}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%     Skills
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\cvsection{Skills}
+
+\renewenvironment{cvskills}{%
+  \begin{center}
+    \setlength\tabcolsep{1ex}
+    \setlength{\extrarowheight}{0pt}
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l L{13.3cm}}
+  }{%
+    \end{tabular*}
+  \end{center}
+}
+
+\begin{cvskills}
+	\cvskill
+		{Languages}
+		{C\#/.NET, Kotlin, Java, Python, SQL (PostgreSQL / SQL Server); working knowledge of TypeScript / Node.js}
+	\cvskill
+		{Architecture \& Cloud}
+		{Distributed Systems, Microservices, REST APIs, Event-Driven Architecture (Kafka / RabbitMQ), AWS, GCP, Docker, Kubernetes, Terraform, Observability (Grafana, Elasticsearch, Datadog)}
+	\cvskill
+		{Leadership \& Practice}
+		{Engineering Standards, Cloud Migrations, Hiring \& Interview Design, Coaching \& Career Growth, Code Review, TDD, CI/CD, AI Developer Tooling (Cursor, Claude Code, Anthropic SDK)}
+\end{cvskills}
+
+\vspace{-1mm}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     Education
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -55,87 +148,9 @@
 	\cventry
 	{Bachelor of Science in Electrical Engineering}
 	{The Pennsylvania State University}
-	{University Park, PA}
+	{}
 	{May 2018}
 	{}
 \end{cventries}
 
-\vspace{-6mm}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%     Experience
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\cvsection{Experience}
-\begin{cventries}
-\linespread{1.40}
-	\cventry
-	{Software Engineer (Full Stack)}
-	{Exiger}
-	{}
-	{August 2020 - Present}
-	{\begin{cvitems}
-		\item {Design, build, and test new user facing features for financial compliance OMS platform. Duties range across the stack by leveraging C\#, ASP.NET, SQL Server, Javascript, Jenkins, and more. Regularly collaborate with stakeholders to ensure optimal user experience.}
-		\item {Monitor system health through logging and monitoring tools. Quickly resolve issues and optimize code/queries to minimize resource requirements. }
-		\item {Identify and create automation for repetitive work, reducing engineering time from 2+ hours to several seconds in some instances.}
-		\item {Ensure code is stable and well-tested during development. Created unit test framework to reduce test creation/run time by 50\%.}
-		\item {Design and create REST API routes for customer integration. Update documentation accordingly.}
-		\item {Establish and support RabbitMQ topology to pass messages between services.}
-		\item {Write and optimize SQL queries to fulfill ad-hoc customer requests and business requirements.}
-		\item {Peer review code, lead and participate in design discussions, and research/implement optimal architecture per team's vision.}
-		\end{cvitems}}
-	\cventry
-	{Software Engineer}
-	{QorTek Inc.}
-	{}
-	{June 2018 – August 2020}
-	{\begin{cvitems}
-		\item {Lead the development of a closed-loop acoustics processing system in C\# utilizing asynchronous programming and custom data visualization methods with the .NET framework. The system can also automate tests and process real-time data for the user.}
-		\item {Designed and implemented a low latency, high throughput streaming protocol for use in time-sensitive applications. Utilized the protocol with a custom multithreaded streaming application.}
-		\item {Create and maintain C\# class library of math algorithms, backend data visualization, framework enhancements, and more. Lead efforts and discussions about standardization and scalability of codebase.}
-		\item {Designed, tested, and verified scripts that measure system health for irregularities to identify critical bugs and aid in their resolution.}
-		\end{cvitems}}
-	\cventry
-	{Test and Automation Engineering Intern}
-	{Solid State Ceramics}
-	{}
-	{August 2017 – May 2018}
-	{\begin{cvitems}
-		\item {Independently created automated ceramic piezoelectric transformer characterization program using LabVIEW. The ability to automate this process has saved the manufacturer hundreds of hours of employee labor.}
-		\end{cvitems}}
-	\cventry
-	{Engineering Intern}
-	{QorTek Inc.}
-	{}
-	{May 2017 – August 2017}
-	{\begin{cvitems}
-		\item {Designed and tested attitude control system for small satellites using C\#. Controlled hardware via micro-controller, which had data live-streamed to it via Bluetooth API. This program led to the successful validation of critical project goals.}
-		\end{cvitems}}
-\end{cventries}
-
-\vspace{-5mm}
-\cvsection{Skills}
-
-\begin{cventries}
-	\cventry
-	{}
-	{\def\arraystretch{1.15}{\begin{tabular}{ l l }
-		Languages / Tech:  & {\skill{ C\#, JavaScript, HTML, ASP.NET, SQL}} \\
-		Software:  & {\skill{ Visual Studio, SSMS, IIS, RabbitMQ, Jenkins, Datadog}} \\
-		Computer Science:  & {\skill{ Rest API, OOP Principles, Data Structures, Algorithms}} \\
-		\end{tabular}}}
-	{}
-	{}
-	{}
-\end{cventries}
-
-\vspace{-10mm}
-\cvsection{Projects}
-\begin{cventries}
-	\cventry
-	{Desktop application to manage players stats, dice rolls, and inventory. Code managed and documented on GitHub. New features are added by talking with players on a weekly basis during campaign sessions. Persistent game data structures allows players to easily save their data.}
-	{Dungeons and Dragons Hub}
-	{C\#, Windows Forms}
-	{https://github.com/smyers24/DnD-Hub-V2}
-	{}
-
-\end{cventries}
 \end{document}
