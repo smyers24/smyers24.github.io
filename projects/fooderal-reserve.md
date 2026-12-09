@@ -9,8 +9,6 @@ image: /assets/projects/fooderal-reserve/og.jpg
   <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL 16</li><li>Docker Compose</li><li>MIT license</li>
 </ul>
 
-<p class="button-row"><a class="button" href="https://github.com/smyers24/fooderal-reserve">Source on GitHub</a></p>
-
 <figure class="shot-wide">
   <img src="{{ '/assets/projects/fooderal-reserve/recipes.webp' | relative_url }}" width="1280" height="800" alt="The recipe list: recipe cards with photos, a search box, a cuisine filter and tag chips.">
 </figure>
@@ -85,4 +83,4 @@ image: /assets/projects/fooderal-reserve/og.jpg
 - **Running it:** Docker Compose with three services (database, API, and nginx serving the web app), so it runs the same on a laptop or an AWS EC2 instance.
 - **Security:** no default passwords in code, bcrypt-hashed passwords with JWT sessions, an SSRF guard on recipe import, and photos stripped of location data and served through signed links.
 
-<p class="callout">The code is open source under the MIT license: <a href="https://github.com/smyers24/fooderal-reserve">smyers24/fooderal-reserve on GitHub</a>. You can run your own copy with Docker Compose.</p>
+<p class="callout">The source is private for now. I'm happy to walk through it; <a href="mailto:{{ site.author.email }}">get in touch</a>.</p>
