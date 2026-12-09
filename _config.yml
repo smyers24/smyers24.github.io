@@ -46,6 +46,7 @@ defaults:
 
 exclude:
   - README.md
+  - fooderal-demo/README.md
   - Gemfile
   - Gemfile.lock
   - vendor/
