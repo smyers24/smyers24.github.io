@@ -1,8 +1,8 @@
 # Site settings. Restart `bundle exec jekyll serve` after editing this file.
 title: Scott Myers
-tagline: Full stack software engineer
+tagline: Senior engineer and tech lead
 description: >-
-  Scott Myers is a full stack software engineer who builds tools that make
+  Scott Myers is a senior engineer and tech lead who builds tools that make
   other people's work easier. Projects, writing and notes.
 author:
   name: Scott Myers

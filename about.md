@@ -1,51 +1,38 @@
 ---
 title: About
 permalink: /about/
-lede: Full stack engineer, electrical engineer by training, and someone who likes writing code that saves other people time.
+lede: Senior engineer and tech lead. I design, migrate and run distributed systems, cloud platforms and production AI tooling, and I like staying hands-on in the code.
 ---
 
 ## Hello!
 
-My name is Scott Myers and I am a full stack engineer with 3+ years of full-time software development experience. Currently, I work on a scrum team at Exiger where my teammates and I collaboratively build a financial compliance OMS platform using industry standard tools like Jenkins, Git, ASP.NET, and more. I'm most comfortable with C# but am also familiar with JavaScript and Python. Previously, I built desktop applications used to automate testing and save engineers from doing tedious, repeated work. In doing so, I became passionate about writing code that makes other people's lives easier.
+I'm Scott Myers, a senior engineer and tech lead with 8+ years of experience. Most recently I was Tech Lead and Interim Engineering Manager at Exiger, where I led a multi-region GCP to AWS migration, turned around a struggling platform, and built AI developer tooling that's now used across six teams. I like taking ambiguous, cross-team problems from design through release, and I work mostly in C#/.NET, Kotlin/Java and Python.
 
-Outside of coding, my interests lie in video games, cooking, and hanging out with my dog.
+I started out as an electrical engineer (B.S., Penn State), building test automation and signal-processing software for hardware. That's where I learned the thing I still care most about: writing software that makes other people's work easier.
 
-Want to talk? I'm always interested in hearing new ideas, starting new collaborations, and getting feedback. Email me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> or find me on [GitHub](https://github.com/{{ site.github_username }}).
+Outside of work I like video games, cooking (hence [Fooderal Reserve]({{ '/projects/fooderal-reserve/' | relative_url }})), and hanging out with my dog.
 
-## Programming skills
+Want to talk? I'm always interested in new ideas, collaborations and feedback. Email me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> or find me on [GitHub](https://github.com/{{ site.github_username }}). My [resume]({{ '/resume/' | relative_url }}) has the details.
 
-### C#: back end, desktop applications and more
-- Back-end work such as APIs, data processing and more.
-- Desktop development, typically tools that automate tedious tasks or save time by bringing commonly needed tools together.
-- Writing tests and ensuring proper code coverage.
-- Writing tools to monitor system health.
+## Highlights
 
-### JavaScript and Razor (CSHTML): front end
-- Scripting for front-end work.
-- Views written in Razor to go with the JavaScript.
+- **Platform turnaround:** cut monthly incidents by 75% and brought the slowest endpoints of a core product from 30 seconds to under 2.
+- **AI developer tooling:** built a PR review bot on the Anthropic SDK that reviews about 100 pull requests a day across six teams, plus an incident triage agent that cut time to root cause from over an hour to about 15 minutes.
+- **Cloud migration:** led five engineers moving 10+ services from GCP to multi-region AWS (EC2, RDS, Kubernetes, Terraform) while staying FedRAMP compliant, with all cutover inside maintenance windows.
+- **Observability:** moved from Datadog to Grafana with no telemetry gaps, adding tracing and alerting and saving $400K a year.
+- **Leadership:** managed five engineers for nine months as interim EM and helped hire six engineers.
 
-### Python: projects
-- Several Raspberry Pi projects, such as a Spotify server, a Minecraft server and basic LED control.
-- Smaller projects such as [a change machine](https://github.com/smyers24/Change-Machine) and [a text to NATO phonetic alphabet translator](https://github.com/smyers24/Text-to-NATO-Phonetic-Alphabet).
-- A stats analysis program and a web crawler that generates word clouds.
+## Skills
 
-### Verilog: FPGAs, in simulation and on hardware
-- Interfacing between Ethernet and DMA protocols to manage data in a complex FPGA system.
-- Improving and optimizing low-latency systems.
+### Languages
+C#/.NET, Kotlin, Java, Python and SQL (PostgreSQL and SQL Server), with working knowledge of TypeScript, React and Node.js.
 
-### LabVIEW: automation
-- A complex automation program using the Digilent WaveForms SDK, SCPI commands, data processing and file I/O.
-  - Built to cut the labor hours spent on repetitive tasks: it runs the test, processes the data and saves it for later review.
-  - Cut test time by over 400%, and is still in regular use.
-  - Entirely self-led.
+### Architecture and cloud
+Distributed systems, microservices, REST APIs, event-driven architecture (Kafka, RabbitMQ), AWS, GCP, Docker, Kubernetes, Terraform, and observability (Grafana, Elasticsearch, Datadog).
 
-### MATLAB and Octave: data processing
-- Finding and isolating problem patterns in a system by evaluating massive data sets for abnormalities.
-  - Located the issue behind, and led to the fix of, a critical and long-standing bug.
-- Complex algorithm solving.
+### Leadership and practice
+Engineering standards, cloud migrations, hiring and interview design, coaching, code review, TDD, CI/CD, and AI developer tooling (Claude Code, Cursor, Anthropic SDK).
 
-### C++: self-taught basics
-- Syntax and fundamentals; implemented several math algorithms.
-
-### BGScript: Bluetooth
-- Pseudo-serial communication over Bluetooth between a microcontroller and a computer.
+### Earlier work
+- **Hardware and test automation:** LabVIEW automation with the Digilent WaveForms SDK and SCPI that cut test time by over 400%; Verilog on FPGAs, interfacing Ethernet and DMA in low-latency systems; MATLAB analysis of large data sets that found the cause of a long-standing critical bug.
+- **Side projects:** Raspberry Pi servers (Spotify, Minecraft), Bluetooth serial links in BGScript, and small Python and C++ programs on the [projects page]({{ '/projects/' | relative_url }}).
