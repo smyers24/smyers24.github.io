@@ -7,12 +7,6 @@ summary: How I built a self-hosted recipe manager in under a week by running an 
 image: /assets/projects/fooderal-reserve/og.jpg
 ---
 
-<!--
-  DRAFT for Scott to review. Things to check before publishing:
-  - Every sentence is written in your voice; change anything that isn't how you'd say it.
-  - The numbers in "By the numbers" were counted from the repo on 2026-12-09. Re-count if you add more.
-  - If you make the repo public, add a "Source on GitHub" link at the end and on the project page.
--->
 
 Every week in our house starts with the same question: what's for dinner? We had recipes saved in browser bookmarks, screenshots, a notes app and a couple of cookbooks, and nobody could ever remember what was already in the pantry. So I built **[Fooderal Reserve]({{ '/projects/fooderal-reserve/' | relative_url }})**, a self-hosted recipe manager that answers that question and then writes the shopping list.
 
@@ -105,6 +99,5 @@ Scaling a recipe by 1.5 turns ⅓ cup into 0.5 cups, which is easy, but it also 
 
 ## What's next
 
-I deliberately put off CI, deployment to AWS and automated database backups. It's a small app for one household, and they'll come when it moves off my PC. <!-- Scott: add what you actually plan next, or delete this line. -->
+I deliberately put off CI, deployment to AWS and automated database backups. It's a small app for one household, and they'll come when it moves off my PC.
 
-<!-- If the repo goes public: add "The source is on GitHub: https://github.com/smyers24/fooderal-reserve" here. -->

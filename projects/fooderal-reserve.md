@@ -9,6 +9,8 @@ image: /assets/projects/fooderal-reserve/og.jpg
   <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL 16</li><li>Docker Compose</li><li>MIT license</li>
 </ul>
 
+<p class="button-row"><a class="button" href="{{ '/blog/building-fooderal-reserve/' | relative_url }}">Read how I built it</a></p>
+
 <figure class="shot-wide">
   <img src="{{ '/assets/projects/fooderal-reserve/recipes.webp' | relative_url }}" width="1280" height="800" alt="The recipe list: recipe cards with photos, a search box, a cuisine filter and tag chips.">
 </figure>
