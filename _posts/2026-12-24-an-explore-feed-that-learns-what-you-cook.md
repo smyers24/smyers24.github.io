@@ -7,9 +7,9 @@ summary: Fooderal Reserve now has a feed of shared recipes that suggests what to
 image: /assets/projects/fooderal-reserve/og.jpg
 ---
 
-Since [Fooderal Reserve went live]({{ '/blog/fooderal-reserve-goes-live/' | relative_url }}), more than one household can use it, but everyone's recipes mostly stayed in their own corner. You could mark a recipe as shared, and then it was up to other people to find it.
+Since [Fooderal Reserve went live]({{ '/blog/fooderal-reserve-goes-live/' | relative_url }}), it's ready for friends and family to join by invitation. But sharing was the weak spot: you could mark a recipe as shared, and then it was up to other people to find it.
 
-So the app now has an **Explore** page: a social-style feed of the recipes people have chosen to share, with suggestions based on what you usually cook and what's already in your pantry. You can try it in the **[demo](https://fooderalreserve.com/demo/)** without an account.
+So the app now has an **Explore** page: a social-style feed of the recipes people have chosen to share, with suggestions based on what you usually cook and what's already in your pantry. The live site is invite-only and just getting started, so the best place to try it is the **[demo](https://fooderalreserve.com/demo/)**, which has sample recipes and needs no account.
 
 <figure>
   <img src="{{ '/assets/projects/fooderal-reserve/explore.webp' | relative_url }}" width="1280" height="687" decoding="async" alt="The Explore page on its For you tab. A Spanish Tortilla shared by another cook is suggested 'because you like vegetarian recipes and recipes with potatoes', with a full bar reading 'You have everything for this'. A side panel explains how suggestions are picked.">
@@ -25,7 +25,7 @@ So the app now has an **Explore** page: a social-style feed of the recipes peopl
 
 ## How it learns
 
-"An algorithm that learns what you like" sounds like it needs a machine learning model. For a few households, it doesn't. There isn't enough data to train anything useful, and an AI service would add a running cost to an app that lives on about $11 a month. What it does have is good signals, because people already use the app to cook.
+"An algorithm that learns what you like" sounds like it needs a machine learning model. For a few households, it doesn't. There isn't enough data to train anything useful, and an AI service would add a running cost to an app that lives on about $11 a month. What it does have is good signals, because planning, cooking and rating all happen in the app.
 
 ### Step 1: turn habits into a taste profile
 
@@ -93,4 +93,4 @@ The [demo](https://fooderalreserve.com/demo/) runs entirely in the browser, with
 
 ## What's next
 
-The weights are starting guesses. The next step is to see whether they hold up once more people are sharing and cooking, and adjust from there.
+The weights are starting guesses. The next step is to see whether they hold up once friends and family are sharing and cooking, and adjust from there.
