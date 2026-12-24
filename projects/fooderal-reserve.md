@@ -9,7 +9,7 @@ image: /assets/projects/fooderal-reserve/og.jpg
   <li>React 19</li><li>TypeScript</li><li>Vite</li><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>PostgreSQL 16</li><li>Docker Compose</li><li>MIT license</li>
 </ul>
 
-<p class="button-row"><a class="button" href="{{ '/fooderal-demo/' | relative_url }}">Try the live demo</a> <a class="button secondary" href="{{ '/blog/building-fooderal-reserve/' | relative_url }}">Read how I built it</a></p>
+<p class="button-row"><a class="button" href="https://fooderalreserve.com/demo/">Try the live demo</a> <a class="button secondary" href="{{ '/blog/building-fooderal-reserve/' | relative_url }}">Read how I built it</a></p>
 
 <p class="muted">The demo runs entirely in your browser with sample data: try anything, and nothing you change leaves your browser.</p>
 
@@ -22,6 +22,7 @@ image: /assets/projects/fooderal-reserve/og.jpg
 <ul class="feature-list">
   <li><strong>Spin for dinner:</strong> a wheel picks a random recipe, optionally limited by cuisine, difficulty or tags.</li>
   <li><strong>Cook from the pantry:</strong> recipes ranked by how few ingredients you're missing.</li>
+  <li><strong>Explore:</strong> a feed of recipes other people have shared, with suggestions based on what you cook and what's in your pantry. <a href="{{ '/blog/fooderal-reserve-explore/' | relative_url }}">How it works</a>.</li>
   <li><strong>Import from a link:</strong> reads the recipe data most sites publish, flags anything it had to guess, and keeps the source link.</li>
   <li><strong>Save from paid sites:</strong> a bookmark sends a recipe from sites like NYT Cooking without Fooderal ever holding your password.</li>
   <li><strong>Weekly meal plan:</strong> one lunch for the week and a dinner each night, picked or filled at random.</li>
@@ -44,6 +45,10 @@ image: /assets/projects/fooderal-reserve/og.jpg
   <figure>
     <img src="{{ '/assets/projects/fooderal-reserve/pantry.webp' | relative_url }}" width="1280" height="800" loading="lazy" decoding="async" alt="Pantry items on the left and recipe suggestions ranked by missing ingredients on the right.">
     <figcaption>Pantry, with recipes ranked by how few ingredients you're missing.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/projects/fooderal-reserve/explore.webp' | relative_url }}" width="1280" height="687" loading="lazy" decoding="async" alt="The Explore feed suggesting a shared recipe, with why it was picked and how much of it is in the pantry.">
+    <figcaption>Explore shared recipes, with suggestions that say why they were picked.</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/projects/fooderal-reserve/import.webp' | relative_url }}" width="1280" height="800" loading="lazy" decoding="async" alt="Reviewing an imported recipe, with guessed fields marked.">
